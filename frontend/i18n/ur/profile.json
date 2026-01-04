@@ -1,0 +1,86 @@
+{
+  "profile.title": {
+    "message": "پروفائل - {siteTitle}",
+    "description": "Profile page title"
+  },
+  "profile.description": {
+    "message": " fizیکل ای آئی کورس کے لیے آپ کا پروفائل صفحہ",
+    "description": "Profile page description"
+  },
+  "profile.your_profile": {
+    "message": "آپ کا پروفائل",
+    "description": "Your profile heading"
+  },
+  "profile.profile_link": {
+    "message": "پروفائل",
+    "description": "Profile link in navigation"
+  },
+  "profile.settings_link": {
+    "message": "ترتیبات",
+    "description": "Settings link in navigation"
+  },
+  "profile.courses_link": {
+    "message": "میرے کورسز",
+    "description": "My Courses link in navigation"
+  },
+  "profile.certificates_link": {
+    "message": "سندیں",
+    "description": "Certificates link in navigation"
+  },
+  "profile.personal_info": {
+    "message": "ذاتی معلومات",
+    "description": "Personal information section title"
+  },
+  "profile.name_label": {
+    "message": "نام:",
+    "description": "Name label"
+  },
+  "profile.email_label": {
+    "message": "ای میل:",
+    "description": "Email label"
+  },
+  "profile.member_since_label": {
+    "message": "رکنیت کا وقت:",
+    "description": "Member since label"
+  },
+  "profile.bio_label": {
+    "message": "بائیو:",
+    "description": "Bio label"
+  },
+  "profile.learning_progress": {
+    "message": "سیکھنے کی پیشرفت",
+    "description": "Learning progress section title"
+  },
+  "profile.courses_completed": {
+    "message": "کورسز مکمل ہو گئے",
+    "description": "Courses completed label"
+  },
+  "profile.hours_learned": {
+    "message": "گھنٹے سیکھے گئے",
+    "description": "Hours learned label"
+  },
+  "profile.completion_rate": {
+    "message": "تکمیل کی شرح",
+    "description": "Completion rate label"
+  },
+  "profile.achievements": {
+    "message": "کامیابیاں",
+    "description": "Achievements section title"
+  },
+  "profile.edit_profile": {
+    "message": "پروفائل میں ترمیم کریں",
+    "description": "Edit profile button"
+  },
+  "profile.save_changes": {
+    "message": "تبدیلیاں محفوظ کریں",
+    "description": "Save changes button"
+  },
+  "profile.cancel": {
+    "message": "منسوخ کریں",
+    "description": "Cancel button"
+  },
+  "profile.logout": {
+    "message": "لاگ آوٹ",
+    "description": "Logout button"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "link.title.Course Modules": {
+    "message": "کورس کے مoduleس",
+    "description": "Title for the Course Modules footer links"
+  },
+  "link.title.Resources": {
+    "message": "وسائل",
+    "description": "Title for the Resources footer links"
+  },
+  "link.title.More": {
+    "message": "مزید",
+    "description": "Title for the More footer links"
+  },
+  "link.item.label.Module 1: ROS 2": {
+    "message": "مODULE 1: ROS 2",
+    "description": "Module 1 link label"
+  },
+  "link.item.label.Module 2: Simulation": {
+    "message": "مODULE 2: سیمولیشن",
+    "description": "Module 2 link label"
+  },
+  "link.item.label.Module 3: NVIDIA Isaac": {
+    "message": "مODULE 3: NVIDIA ISAAC",
+    "description": "Module 3 link label"
+  },
+  "link.item.label.Module 4: VLA Systems": {
+    "message": "مODULE 4: VLA سسٹم",
+    "description": "Module 4 link label"
+  },
+  "link.item.label.Assessments": {
+    "message": "جائزہ",
+    "description": "Assessments link label"
+  },
+  "link.item.label.Hardware Requirements": {
+    "message": "ہارڈ ویئر کی ضروریات",
+    "description": "Hardware Requirements link label"
+  },
+  "link.item.label.Capstone Project": {
+    "message": "کیپ اسٹون پروجیکٹ",
+    "description": "Capstone Project link label"
+  },
+  "link.item.label.GitHub Repository": {
+    "message": "گیتھب ریپوزٹری",
+    "description": "GitHub Repository link label"
+  },
+  "copyright": {
+    "message": "کاپی رائٹ © $ YEAR $ فزیکل ای آئی کورس. ڈوکوسورس کے ساتھ تیار کردہ.",
+    "description": "The footer copyright"
+  }
+}

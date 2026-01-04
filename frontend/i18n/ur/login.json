@@ -1,0 +1,58 @@
+{
+  "login.title": {
+    "message": "لاگ ان - {siteTitle}",
+    "description": "Login page title"
+  },
+  "login.description": {
+    "message": " fizیکل ای آئی کورس تک رسائی کے لیے سائن ان کریں",
+    "description": "Login page description"
+  },
+  "login.welcome_back": {
+    "message": "واپس مبارک ہو",
+    "description": "Welcome back heading"
+  },
+  "login.subtitle": {
+    "message": "اپنے روبوٹکس کورس کے مواد تک رسائی کے لیے سائن ان کریں",
+    "description": "Login subtitle"
+  },
+  "login.email_label": {
+    "message": "ای میل ایڈریس",
+    "description": "Email label"
+  },
+  "login.password_label": {
+    "message": "پاس ورڈ",
+    "description": "Password label"
+  },
+  "login.remember_me": {
+    "message": "مجھے یاد رکھیں",
+    "description": "Remember me label"
+  },
+  "login.forgot_password": {
+    "message": "پاس ورڈ بھول گئے؟",
+    "description": "Forgot password link"
+  },
+  "login.signin_button": {
+    "message": "سائن ان کریں",
+    "description": "Sign in button text"
+  },
+  "login.or": {
+    "message": "یا",
+    "description": "Or divider text"
+  },
+  "login.google_button": {
+    "message": "Google کے ساتھ جاری رکھیں",
+    "description": "Google login button"
+  },
+  "login.github_button": {
+    "message": "GitHub کے ساتھ جاری رکھیں",
+    "description": "GitHub login button"
+  },
+  "login.no_account": {
+    "message": "اکاؤنٹ نہیں ہے؟",
+    "description": "No account text"
+  },
+  "login.signup_link": {
+    "message": "سائن اپ کریں",
+    "description": "Sign up link"
+  }
+}

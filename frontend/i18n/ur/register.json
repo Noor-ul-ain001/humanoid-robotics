@@ -1,0 +1,78 @@
+{
+  "register.title": {
+    "message": "رجسٹر - {siteTitle}",
+    "description": "Register page title"
+  },
+  "register.description": {
+    "message": " fizیکل ای آئی کورس کے لیے اکاؤنٹ بنائیں",
+    "description": "Register page description"
+  },
+  "register.create_account": {
+    "message": "اکاؤنٹ بنائیں",
+    "description": "Create account heading"
+  },
+  "register.subtitle": {
+    "message": "ہمارے روبوٹکس کمیونٹی میں شامل ہوں اور آج سے سیکھنا شروع کریں",
+    "description": "Register subtitle"
+  },
+  "register.full_name_label": {
+    "message": "مکمل نام",
+    "description": "Full name label"
+  },
+  "register.email_label": {
+    "message": "ای میل ایڈریس",
+    "description": "Email label"
+  },
+  "register.password_label": {
+    "message": "پاس ورڈ",
+    "description": "Password label"
+  },
+  "register.confirm_password_label": {
+    "message": "پاس ورڈ کی تصدیق کریں",
+    "description": "Confirm password label"
+  },
+  "register.terms_agreement": {
+    "message": "میں {termsLink} اور {privacyLink} سے اتفاق کرتا ہوں",
+    "description": "Terms agreement text"
+  },
+  "register.terms_link": {
+    "message": "سروس کی شرائط",
+    "description": "Terms of service link"
+  },
+  "register.privacy_link": {
+    "message": "رازداری کی پالیسی",
+    "description": "Privacy policy link"
+  },
+  "register.terms_agreement_text": {
+    "message": "میں ",
+    "description": "Terms agreement text"
+  },
+  "register.terms_agreement_and": {
+    "message": " اور ",
+    "description": "Terms agreement and connector"
+  },
+  "register.create_button": {
+    "message": "اکاؤنٹ بنائیں",
+    "description": "Create account button text"
+  },
+  "register.or": {
+    "message": "یا",
+    "description": "Or divider text"
+  },
+  "register.google_signup": {
+    "message": "Google کے ساتھ سائن اپ کریں",
+    "description": "Google signup button"
+  },
+  "register.github_signup": {
+    "message": "GitHub کے ساتھ سائن اپ کریں",
+    "description": "GitHub signup button"
+  },
+  "register.have_account": {
+    "message": "پہلے سے اکاؤنٹ ہے؟",
+    "description": "Have account text"
+  },
+  "register.signin_link": {
+    "message": "سائن ان کریں",
+    "description": "Sign in link"
+  }
+}

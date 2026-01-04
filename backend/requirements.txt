@@ -1,0 +1,30 @@
+# Core FastAPI Dependencies
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+
+# Database
+sqlalchemy==2.0.25
+alembic==1.13.1
+psycopg2-binary==2.9.9
+asyncpg==0.29.0
+
+# Data Validation & Settings
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.6
+
+# AI & Vector Database
+qdrant-client==1.7.0
+openai==1.7.0
+groq>=0.15.0
+aiosqlite==0.19.0
+tiktoken==0.5.2
+sentence-transformers==2.2.2
+torch>=2.2.0
+
+# Rate Limiting
+slowapi==0.1.9

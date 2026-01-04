@@ -1,0 +1,38 @@
+{
+  "title": {
+    "message": "فزیکل ای آئی کورس",
+    "description": "The title in the navbar"
+  },
+  "item.label.Auth": {
+    "message": "اوث",
+    "description": "Auth dropdown label"
+  },
+  "item.label.Login": {
+    "message": "لاگ ان",
+    "description": "Login link label"
+  },
+  "item.label.Register": {
+    "message": "رجسٹر",
+    "description": "Register link label"
+  },
+  "item.label.Profile": {
+    "message": "پروفائل",
+    "description": "Profile link label"
+  },
+  "item.label.Course Content": {
+    "message": "کورس کا مواد",
+    "description": "Course Content link label"
+  },
+  "item.label.Assessments": {
+    "message": "جائزہ",
+    "description": "Assessments link label"
+  },
+  "item.label.Hardware": {
+    "message": "ہارڈ ویئر",
+    "description": "Hardware link label"
+  },
+  "item.label.Capstone Project": {
+    "message": "کیپ اسٹون پروجیکٹ",
+    "description": "Capstone Project link label"
+  }
+}

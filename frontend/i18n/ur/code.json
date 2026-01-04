@@ -1,0 +1,332 @@
+{
+  "theme.ErrorPageContent.title": {
+    "message": "یہ بہت تکلیف دہ ہے!",
+    "description": "The title of the fallback page when the page crashed"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "دوبارہ کوشش کریں",
+    "description": "The label of the button to try again after a page crash"
+  },
+  "theme.NotFound.title": {
+    "message": "صفحہ نہیں ملا",
+    "description": "The title of the 404 page"
+  },
+  "theme.NotFound.p1": {
+    "message": "ہمیں وہ صفہ نہیں ملا جو آپ تلاش کر رہے تھے.",
+    "description": "The first paragraph of the 404 page"
+  },
+  "theme.NotFound.p2": {
+    "message": "براہ کرم سائٹ کے منتظم سے رابطہ کریں اور اس بات کی اطلاع دیں کہ یہ لنک غلط ہے.",
+    "description": "The 2nd paragraph of the 404 page"
+  },
+  "theme.admonition.note": {
+    "message": "نوٹ",
+    "description": "The default label used for the Note admonition (:::note)"
+  },
+  "theme.admonition.tip": {
+    "message": "ٹپ",
+    "description": "The default label used for the Tip admonition (:::tip)"
+  },
+  "theme.admonition.danger": {
+    "message": "خطرہ",
+    "description": "The default label used for the Danger admonition (:::danger)"
+  },
+  "theme.admonition.info": {
+    "message": "معلومات",
+    "description": "The default label used for the Info admonition (:::info)"
+  },
+  "theme.admonition.caution": {
+    "message": "احتیاط",
+    "description": "The default label used for the Caution admonition (:::caution)"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "صفحہ کے شروع پر واپس جائیں",
+    "description": "The ARIA label for the back to top button"
+  },
+  "theme.blog.archive.title": {
+    "message": "ارشیو",
+    "description": "The page & hero title of the blog archive page"
+  },
+  "theme.blog.archive.description": {
+    "message": "ارشیو",
+    "description": "The page & hero description of the blog archive page"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "بلاگ پوسٹس کی فہرست کا صفحہ",
+    "description": "The ARIA label for the blog pagination"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "جدید ترین اندراجات",
+    "description": "The label used to navigate to the newer blog posts page (previous page)"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "پرانے اندراجات",
+    "description": "The label used to navigate to the older blog posts page (next page)"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "بلاگ پوسٹ کا صفحہ",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "جدید ترین پوسٹ",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "پرانی پوسٹ",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.blog.post.plurals": {
+    "message": "ایک پوسٹ|{count} پوسٹس",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} کے ساتھ ٹیگ کردہ \"{tagName}\"",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "تمام ٹیگس دیکھیں",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "ڈارک/لائٹ موڈ (فی الحال {mode})",
+    "description": "The ARIA label for the navbar color mode toggle"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "ڈارک موڈ",
+    "description": "The ARIA label for the dark mode toggle in light mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "لائٹ موڈ",
+    "description": "The ARIA label for the light mode toggle in dark mode"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "صفحہ کا نیویگیشن",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.DocCard.categoryDescription": {
+    "message": "{count} آئٹمز",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "دستاویزات کا صفحہ",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "پچھلا",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "اگلا",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "ایک دستاویز|{count} دستاویزات",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "\"{tagName}\" کے ساتھ {nDocsTagged} ٹیگ کردہ",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "ورژن: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "یہ {siteTitle} {versionLabel} کے لیے دستاویزات ہیں، جو ابھی تک جاری نہیں کی گئی ہے.",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "یہ {siteTitle} {versionLabel} کے لیے دستاویزات ہیں، جو جاری ورژن نہیں ہے.",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "تازہ ترین دستاویزات دیکھنے کے لیے {latestVersionLink} ({versionLabel}) پر جائیں، یا {latestVersionLink} پر سوئچ کریں.",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "تازہ ترین ورژن",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.common.editThisPage": {
+    "message": "اس صفحے میں ترمیم کریں",
+    "description": "The link label to edit the current page"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "ہیڈنگ کا مستقل لنک",
+    "description": "Title for link to heading"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " {date} کو",
+    "description": "The words used to describe on which date a page was last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " {user} کی طرف سے",
+    "description": "The words used to describe by who the page was last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "آخری تازہ کاری{atDate}{byUser}",
+    "description": "The sentence used to display when a page was last updated, and by who"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "مینو پر واپس جائیں",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "ورژنز",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "زبانیں",
+    "description": "The label for the navbar languages dropdown on mobile view"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "اس صفحے پر",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "بلاگ کے حالیہ پوسٹس کا نیویگیشن",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "کاپی کردہ",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "کوڈ کلپ بورڈ پر کاپی کریں",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "کاپی",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "لفظ کے لفاف کو ٹوگل کریں",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.DocSidebarItem.toggleCollapsedCategoryAriaLabel": {
+    "message": "ٹوگل کریں \"{label}\" سائڈ بار کیٹیگری",
+    "description": "The ARIA label to toggle the collapsible sidebar category"
+  },
+  "theme.navbar.mobileSidebarMenu.toggleSidebarButtonAriaLabel": {
+    "message": "سائڈ بار ٹوگل کریں",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.navbar.mobileSidebarMenu.backButtonLabel": {
+    "message": "سائڈ بار پر واپس جائیں",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "تمام {count} نتائج دیکھیں"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "ایک دستاویز ملا|{count} دستاویزات ملیں",
+    "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "\"{query}\" کے لیے {count} نتائج",
+    "description": "The search page title for non-empty query"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "دستاویزات میں تلاش کریں",
+    "description": "The search page title for empty query"
+  },
+  "theme.SearchPage.inputPlaceholder": {
+    "message": "یہاں تلاش کریں",
+    "description": "The placeholder for search page input"
+  },
+  "theme.SearchPage.inputLabel": {
+    "message": "تلاش کریں",
+    "description": "The ARIA label for search page input"
+  },
+  "theme.SearchPage.algoliaLabel": {
+    "message": "Algolia کے ذریعے تلاش",
+    "description": "The ARIA label for Algolia mention"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "کوئی نتائج نہیں ملے",
+    "description": "The paragraph for empty search result"
+  },
+  "theme.SearchPage.fetchingNewResults": {
+    "message": "نئے نتائج حاصل کیے جا رہے ہیں...",
+    "description": "The paragraph for fetching search results"
+  },
+  "theme.SearchModal.searchBox.resetButtonTitle": {
+    "message": "تلاش کی تاریخ صاف کریں",
+    "description": "The label and ARIA label for search box reset button"
+  },
+  "theme.SearchModal.searchBox.cancelButtonTitle": {
+    "message": "منسوخ کریں",
+    "description": "The label and ARIA label for search box cancel button"
+  },
+  "theme.SearchModal.startScreen.recentSearchesTitle": {
+    "message": "حالیہ تلاشیں",
+    "description": "The title for recent searches"
+  },
+  "theme.SearchModal.startScreen.noRecentSearchesText": {
+    "message": "کوئی حالیہ تلاش نہیں",
+    "description": "The text when no recent searches"
+  },
+  "theme.SearchModal.startScreen.saveRecentSearchButtonTitle": {
+    "message": "اس حالیہ تلاش کو محفوظ کریں",
+    "description": "The label for save recent search button"
+  },
+  "theme.SearchModal.startScreen.removeRecentSearchButtonTitle": {
+    "message": "اس حالیہ تلاش کو ہٹائیں",
+    "description": "The label for remove recent search button"
+  },
+  "theme.SearchModal.errorScreen.titleText": {
+    "message": "نتائج نہیں حاصل کیے جا سکے",
+    "description": "The title for error screen of search modal"
+  },
+  "theme.SearchModal.errorScreen.helpText": {
+    "message": "آپ اپنے نیٹ ورک کنکشن کو چیک کر سکتے ہیں.",
+    "description": "The help text for error screen of search modal"
+  },
+  "theme.SearchModal.footer.selectText": {
+    "message": "منتخب کریں",
+    "description": "The text of the search modal footer button to select a result"
+  },
+  "theme.SearchModal.footer.selectKeyAriaLabel": {
+    "message": "داخل کلید",
+    "description": "The ARIA label for the Enter key in the search modal footer"
+  },
+  "theme.SearchModal.footer.navigateText": {
+    "message": "نیویگیٹ کریں",
+    "description": "The text of the search modal footer button to navigate"
+  },
+  "theme.SearchModal.footer.navigateUpKeyAriaLabel": {
+    "message": "اوپر اسٹریل کلید",
+    "description": "The ARIA label for the ArrowUp key in the search modal footer"
+  },
+  "theme.SearchModal.footer.navigateDownKeyAriaLabel": {
+    "message": "نیچے اسٹریل کلید",
+    "description": "The ARIA label for the ArrowDown key in the search modal footer"
+  },
+  "theme.SearchModal.footer.closeText": {
+    "message": "بند کریں",
+    "description": "The text of the search modal footer button to close the modal"
+  },
+  "theme.SearchModal.footer.closeKeyAriaLabel": {
+    "message": "ایسکیپ کلید",
+    "description": "The ARIA label for the Escape key in the search modal footer"
+  },
+  "theme.SearchModal.noResultsScreen.noResultsText": {
+    "message": "کوئی نتائج نہیں ملے",
+    "description": "The text for no results screen of search modal"
+  },
+  "theme.SearchModal.noResultsScreen.suggestedQueryText": {
+    "message": "ایک تلاش کی کوشش کریں",
+    "description": "The text for suggested query of no results screen of search modal"
+  },
+  "theme.SearchModal.noResultsScreen.reportMissingResultsText": {
+    "message": "کیا آپ کو یہ سمجھنا چاہیے کہ یہ تلاش نتائج پیدا کرنا چاہیے؟",
+    "description": "The text for report missing results of no results screen of search modal"
+  },
+  "theme.SearchModal.noResultsScreen.reportMissingResultsLinkText": {
+    "message": "ہمیں بتائیں",
+    "description": "The text for report missing results of no results screen of search modal"
+  },
+  "theme.SearchModal.placeholder": {
+    "message": "دستاویزات تلاش کریں",
+    "description": "The placeholder of the input in the search modal"
+  }
+}

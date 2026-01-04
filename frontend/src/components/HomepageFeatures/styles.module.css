@@ -1,0 +1,29 @@
+.features {
+  padding: 5rem 0;
+  width: 100%;
+  background: linear-gradient(135deg, #f3e8ff 0%, #e0e7ff 100%);
+}
+
+html[data-theme='dark'] .features {
+  background: linear-gradient(135deg, #2a1830 0%, #1e1b4b 100%);
+}
+
+.featureSvg {
+  height: 200px;
+  width: 200px;
+  filter: drop-shadow(0 10px 15px rgba(0,0,0,0.1));
+  transition: transform 0.3s ease;
+}
+
+.featureSvg:hover {
+  transform: scale(1.05);
+}
+
+html[data-theme='dark'] .featureSvg {
+  filter: drop-shadow(0 10px 15px rgba(0,0,0,0.3));
+}
+
+.features .col {
+  display: flex;
+  flex-direction: column;
+}

@@ -1,0 +1,162 @@
+{
+  "home.title": {
+    "message": "فزیکل ای آئی اور ہیومنوائڈ روبوٹکس",
+    "description": "Homepage title"
+  },
+  "home.tagline": {
+    "message": "ROS 2، سیمولیشن، NVIDIA Isaac، اور وژن-لینگویج-ایکشن سسٹمز میں مہارت حاصل کریں",
+    "description": "Homepage tagline"
+  },
+  "home.start_learning": {
+    "message": "سیکھنا شروع کریں - 5 منٹ ⏱️",
+    "description": "Start learning button text"
+  },
+  "home.course_overview": {
+    "message": "کورس کا جائزہ",
+    "description": "Course overview button text"
+  },
+  "home.modules_title": {
+    "message": "کورس کے مoduleس",
+    "description": "Modules section title"
+  },
+  "home.module1_title": {
+    "message": "مODULE 1: ROS 2",
+    "description": "Module 1 title"
+  },
+  "home.module1_desc": {
+    "message": "روبوٹ آپریٹنگ سسٹم کے فنڈامینٹلز میں مہارت حاصل کریں",
+    "description": "Module 1 description"
+  },
+  "home.module2_title": {
+    "message": "مODULE 2: سیمولیشن",
+    "description": "Module 2 title"
+  },
+  "home.module2_desc": {
+    "message": "سیمولیشن ماحول اور ٹیسٹنگ سیکھیں",
+    "description": "Module 2 description"
+  },
+  "home.module3_title": {
+    "message": "مODULE 3: NVIDIA ISAAC",
+    "description": "Module 3 title"
+  },
+  "home.module3_desc": {
+    "message": "NVIDIA کے روبوٹکس پلیٹ فارم کے ساتھ تعمیر کریں",
+    "description": "Module 3 description"
+  },
+  "home.module4_title": {
+    "message": "مODULE 4: VLA سسٹم",
+    "description": "Module 4 title"
+  },
+  "home.module4_desc": {
+    "message": "وژن-لینگویج-ایکشن سسٹمز تیار کریں",
+    "description": "Module 4 description"
+  },
+  "home.features_title": {
+    "message": "خصوصیات",
+    "description": "Features section title"
+  },
+  "home.ros_mastery_title": {
+    "message": "ROS 2 ماسٹری",
+    "description": "ROS Mastery feature title"
+  },
+  "home.ros_mastery_desc": {
+    "message": "روبوٹ آپریٹنگ سسٹم (ROS 2) سیکھیں - روبوٹکس ڈویلپمنٹ کا صنعتی معیار۔ روبوٹس، ٹاپکس، سروسز، اور ایکشنز کو ماسٹر کریں تاکہ جامع روبوٹک سسٹمز تیار کیے جا سکیں۔",
+    "description": "ROS Mastery feature description"
+  },
+  "home.simulation_title": {
+    "message": "سیمولیشن اور NVIDIA Isaac",
+    "description": "Simulation feature title"
+  },
+  "home.simulation_desc": {
+    "message": "ریئل اسٹک سیمولیشن ماحول میں اپنے روبوٹکس الگورتھم تیار کریں اور ٹیسٹ کریں۔ NVIDIA Isaac اور دیگر ایڈوانسڈ سیمولیشن ٹولز کا استعمال کریں۔",
+    "description": "Simulation feature description"
+  },
+  "home.vla_title": {
+    "message": "وژن-لینگویج-ایکشن سسٹمز",
+    "description": "VLA Systems feature title"
+  },
+  "home.vla_desc": {
+    "message": "ایسے ای آئی سسٹمز تیار کریں جو فزیکل دنیا میں ادراک، سمجھ، اور کارروائی کر سکیں۔ ایڈوانسڈ کمپیوٹر وژن، قدرتی لینگویج پروسیسنگ، اور کنٹرول سسٹمز کا استعمال کریں۔",
+    "description": "VLA Systems feature description"
+  },
+  "home.testimonials_title": {
+    "message": "طلباء کیا کہتے ہیں",
+    "description": "Testimonials section title"
+  },
+  "home.testimonial1": {
+    "message": "یہ کورس نے میری روبوٹکس کی سمجھ کو تبدیل کر دیا۔ NVIDIA Isaac کے ساتھ ہینڈز آن پروجیکٹس حیرت انگیز تھے!",
+    "description": "First testimonial text"
+  },
+  "home.testimonial1_author": {
+    "message": "- الیکس جانسن، روبوٹکس انجینئر",
+    "description": "First testimonial author"
+  },
+  "home.testimonial2": {
+    "message": "ROS کے بنیادی اصولوں سے لے کر ایڈوانس VLA سسٹمز تک کی پیشرفت بہترین طریقے سے ترتیب دی گئی تھی۔ سفارش کی جاتی ہے!",
+    "description": "Second testimonial text"
+  },
+  "home.testimonial2_author": {
+    "message": "- سارہ چین، ای آئی ریسرچر",
+    "description": "Second testimonial author"
+  },
+  "home.testimonial3": {
+    "message": "بالآخر، ایک ایسا کورس جو نظریہ اور فزیکل ای آئی اور ہیومنوائڈ روبوٹکس میں عملی اطلاق کے درمیان پُل کو جوڑتا ہے۔",
+    "description": "Third testimonial text"
+  },
+  "home.testimonial3_author": {
+    "message": "- مارکس رودریگز، پی ایچ ڈی اسٹوڈنٹ",
+    "description": "Third testimonial author"
+  },
+  "home.cta_title": {
+    "message": "فزیکل ای آئ اور ہیومنوائڈ روبوٹکس میں مہارت حاصل کرنے کے لیے تیار ہیں؟",
+    "description": "Call to action title"
+  },
+  "home.cta_subtitle": {
+    "message": "ربوٹکس کے مستقبل کو طاقت دینے والی کٹنگ ایج ٹیکنالوجیز سیکھنے کے لیے ہزاروں طلباء میں شامل ہوں۔",
+    "description": "Call to action subtitle"
+  },
+  "home.cta_button": {
+    "message": "ابھی شروع کریں",
+    "description": "Call to action button text"
+  },
+  "home.stats_students": {
+    "message": "طلباء داخلہ",
+    "description": "Students stat label"
+  },
+  "home.stats_satisfaction": {
+    "message": "طلباء کی مطمئنی",
+    "description": "Satisfaction stat label"
+  },
+  "home.stats_rating": {
+    "message": "کورس کی درجہ بندی",
+    "description": "Rating stat label"
+  },
+  "home.features_extended_title": {
+    "message": "ہمارا کورس کیوں چنیں؟",
+    "description": "Extended features title"
+  },
+  "home.feature_practical": {
+    "message": "دستی سیکھنا",
+    "description": "Practical learning feature title"
+  },
+  "home.feature_practical_desc": {
+    "message": "حقیقی روبوٹس اور سیمولیشن ماحول کے ساتھ عملی تجربہ حاصل کریں۔",
+    "description": "Practical learning feature description"
+  },
+  "home.feature_expert": {
+    "message": "ماہر تعلیم",
+    "description": "Expert instruction feature title"
+  },
+  "home.feature_expert_desc": {
+    "message": "روبوٹکس کے سالوں کے تجربے والے ماہرین سے سیکھیں۔",
+    "description": "Expert instruction feature description"
+  },
+  "home.feature_latest": {
+    "message": "تازہ ترین ٹیکنالوجیز",
+    "description": "Latest tech feature title"
+  },
+  "home.feature_latest_desc": {
+    "message": "روبوٹکس اور ای آئی میں تازہ ترین ٹولز اور فریم ورکس کا ماسٹر کریں۔",
+    "description": "Latest tech feature description"
+  }
+}
